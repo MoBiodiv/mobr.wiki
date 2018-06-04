@@ -1,4 +1,4 @@
-# Notes on R packages by Hadley Wickham - Testing
+# Base Notes on Testing in R
 
 Information for these notes can be found at the following 2 links, both by Hadley Wickham:
 
