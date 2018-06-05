@@ -153,3 +153,13 @@ Autotest has 2 arguments & is run using the following code:
 * **Mac**: Escape
 
 * **Command Line**: Ctrl + C
+
+# Base Sample of Testthat File Structure
+
+`context("Some basic sample testing")`
+
+`test_that("correct values are given for __blank__", {`
+  
+  `expect_equal(fromPackage, correctAnswer)`
+  
+`})`
