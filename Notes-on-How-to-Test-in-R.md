@@ -1,5 +1,3 @@
-# Base Notes on Testing in R
-
 Information for these notes can be found at the following 2 links, both by Hadley Wickham:
 
 Link 1: https://journal.r-project.org/archive/2011/RJ-2011-002/RJ-2011-002.pdf
@@ -9,9 +7,9 @@ Link 2: http://r-pkgs.had.co.nz/tests.html
 
 ***
 
-## Set Up 
+# Set Up 
 
-### _All information for Set Up can be found at Link 2_
+#### _All information for Set Up can be found at Link 2_
 
 * Package Name: ‘testthat’
 
@@ -32,17 +30,17 @@ Link 2: http://r-pkgs.had.co.nz/tests.html
 
 ***
 
-## Adding Tests 
+# Adding Tests 
 
-### _All information for Adding Tests can be found at Link 1 unless specified otherwise_
+#### _All information for Adding Tests can be found at Link 1 unless specified otherwise_
 
 * tests are added in the testthat folder (within the tests folder)
 
 * they are .R files that begin with ‘test’ so that they are recognized by the software
 
-### The .R test files are arranged in the following hierarchy:
+## The .R test files are arranged in the following hierarchy:
 
-### 1. Contexts:
+## 1. Contexts:
 
 * **highest** level of the test structure
 
@@ -54,7 +52,7 @@ Link 2: http://r-pkgs.had.co.nz/tests.html
 
 `context(“Descriptive Name for Testing File Function”)`
 
-### 2. Tests:
+## 2. Tests:
 
 * secondary level of the test structure
 
@@ -66,7 +64,7 @@ Link 2: http://r-pkgs.had.co.nz/tests.html
 
 `test_that(“Description of what is being tested”, {expectation functions})`
 
-### 3. Expectations
+## 3. Expectations
 
 * expectations are used to test whether a packages function produces the correct value given specified parameters/input values
 
@@ -97,9 +95,9 @@ Link 2: http://r-pkgs.had.co.nz/tests.html
 
 ***
 
-## What to Test Tips
+# What to Test Tips
 
-### _All information for What to Test Tips can be found at Link 2_
+#### _All information for What to Test Tips can be found at Link 2_
 
 * Test the external functionality/interface of package functions... NOT the internal. This will lead to more standardized testing that will not have to be changed when the function is modified
 
@@ -112,11 +110,11 @@ Link 2: http://r-pkgs.had.co.nz/tests.html
 
 ***
 
-## How to Run Tests
+# How to Run Tests
 
-### _All information for How to Run Tests can be found at Link 1_
+#### _All information for How to Run Tests can be found at Link 1_
 
-#### Using `source()` and `test_file()`
+## Using `source()` and `test_file()`
 
 To test a source file with a single test file use the following code structure:
 
@@ -130,7 +128,7 @@ By running the above two lines, the functions within the source file that are te
 
 This way of testing would be useful if only one function was altered in the source code/package and a single test file cover the altered function.
 
-#### Using `autotest()`
+## Using `autotest()`
 
 * Autotest re-runs **ALL** testing when either the package/source code **OR** a testing file is changed in any way
 
