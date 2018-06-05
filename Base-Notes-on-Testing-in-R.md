@@ -29,6 +29,9 @@ Link 2: http://r-pkgs.had.co.nz/tests.html
 
 > **Note**: the tests/testthat.R file is NOT where the tests are added
 
+
+***
+
 ## Adding Tests 
 
 ### _All information for Adding Tests can be found at Link 1 unless specified otherwise_
@@ -90,3 +93,65 @@ Link 2: http://r-pkgs.had.co.nz/tests.html
 > * **expect_warning(x, y)**: checks warning statements 
 
 > * **expect_error(x, y)**: checks error statements
+
+
+***
+
+## What to Test Tips
+
+### _All information for What to Test Tips can be found at Link 2_
+
+* Test the external functionality/interface of package functions... NOT the internal. This will lead to more standardized testing that will not have to be changed when the function is modified
+
+* Each function/calculation within a function should have its own test if deemed complicated enough... simple calculations that one is confident will work every time should not need a test of their own
+
+* Test functions that are "fragile" or "complicated" as these are the ones that are more apt to break
+
+###  **"Always write a test when you discover a bug"**
+
+
+***
+
+## How to Run Tests
+
+### _All information for How to Run Tests can be found at Link 1_
+
+#### Using `source()` and `test_file()`
+
+To test a source file with a single test file use the following code structure:
+
+`source(name_of_source_file.R)`
+
+`test_file(name_of_test_file.R)`
+
+By running the above two lines, the functions within the source file that are tested within the test file are checked to see if they pass all tests. 
+
+**Note:** This only uses the one test file specified to test the source code. This means that not all functions within the source code will be checked if one has used multiple test files to cover all functionality of the source code.
+
+This way of testing would be useful if only one function was altered in the source code/package and a single test file cover the altered function.
+
+#### Using `autotest()`
+
+* Autotest re-runs **ALL** testing when either the package/source code **OR** a testing file is changed in any way
+
+Autotest has 2 arguments & is run using the following code:
+
+`autotest(code_path, test_path)`
+
+* code_path = path to source code
+
+* test_path = path to all testing code
+
+* When the above code is run successfully a continuous scan is performed on both directories to look for changes
+
+* Test file is modified - only that test file will be checked against the source code
+
+* Code file is modified - all code is reloaded and all tests are performed against the new code
+
+**To Quit Autotest:**
+
+* **Windows**: Ctrl + Break
+
+* **Mac**: Escape
+
+* **Command Line**: Ctrl + C
