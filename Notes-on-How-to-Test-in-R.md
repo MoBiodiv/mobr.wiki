@@ -118,9 +118,13 @@ Link 2: http://r-pkgs.had.co.nz/tests.html
 
 To test a source file with a single test file use the following code structure:
 
-`source(pathToSourceFile/name_of_source_file.R)`
+`source("pathToSourceFile/name_of_source_file.R")`
 
-`test_file(pathToTestFile/name_of_test_file.R)`
+**Example:** `source("R/mobr.R")`
+
+`test_file("pathToTestFile/name_of_test_file.R")`
+
+**Example:** `test_file("tests/testthat/test_sphere_dist.R")`
 
 By running the above two lines, the functions within the source file that are tested within the test file are checked to see if they pass all tests. 
 
