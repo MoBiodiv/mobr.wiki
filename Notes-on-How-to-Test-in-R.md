@@ -114,7 +114,10 @@ Link 2: http://r-pkgs.had.co.nz/tests.html
 
 #### _All information for How to Run Tests can be found at Link 1_
 
+**Make sure to call the testthat library before running any of the following code:** `library(testthat)`
+
 ## Using `source()` and `test_file()`
+
 
 To test a source file with a single test file use the following code structure:
 
