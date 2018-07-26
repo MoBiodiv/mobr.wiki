@@ -78,7 +78,7 @@ Link 2: http://r-pkgs.had.co.nz/tests.html
 
 > * **expect_equal(x, y)**: checks equality within numerical tolerance (uses the all.equal() function)
 
-> * **expect_equivalent(x, y)**: more linnet version of expect_equal()
+> * **expect_equivalent(x, y)**: more leniet version of expect_equal()
 
 > * **expect_identical(x, y)**: checks for exact equivalence between given numerical values
 
